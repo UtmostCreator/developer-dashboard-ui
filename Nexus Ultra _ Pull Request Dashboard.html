@@ -1,0 +1,1257 @@
+<!DOCTYPE html>
+<!-- saved from url=(0022)http://127.0.0.1:5173/ -->
+<html class="dark" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <script type="module" src="./Nexus Ultra _ Pull Request Dashboard_files/client"></script>
+
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus Ultra | Pull Request Dashboard</title>
+  <style type="text/css" data-vite-dev-id="/home/utmostcreator/Projects/new-design/src/assets/main.css">@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+*, ::before, ::after{
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}
+::backdrop{
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}
+/*
+! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com
+*/
+/*
+1. Prevent padding and border from affecting element width. (https://github.com/mozdevs/cssremedy/issues/4)
+2. Allow adding a border to an element by just adding a border-width. (https://github.com/tailwindcss/tailwindcss/pull/116)
+*/
+*,
+::before,
+::after {
+  box-sizing: border-box; /* 1 */
+  border-width: 0; /* 2 */
+  border-style: solid; /* 2 */
+  border-color: #e5e7eb; /* 2 */
+}
+::before,
+::after {
+  --tw-content: '';
+}
+/*
+1. Use a consistent sensible line-height in all browsers.
+2. Prevent adjustments of font size after orientation changes in iOS.
+3. Use a more readable tab size.
+4. Use the user's configured `sans` font-family by default.
+5. Use the user's configured `sans` font-feature-settings by default.
+6. Use the user's configured `sans` font-variation-settings by default.
+7. Disable tap highlights on iOS
+*/
+html,
+:host {
+  line-height: 1.5; /* 1 */
+  -webkit-text-size-adjust: 100%; /* 2 */
+  -moz-tab-size: 4; /* 3 */
+  -o-tab-size: 4;
+     tab-size: 4; /* 3 */
+  font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; /* 4 */
+  font-feature-settings: normal; /* 5 */
+  font-variation-settings: normal; /* 6 */
+  -webkit-tap-highlight-color: transparent; /* 7 */
+}
+/*
+1. Remove the margin in all browsers.
+2. Inherit line-height from `html` so users can set them as a class directly on the `html` element.
+*/
+body {
+  margin: 0; /* 1 */
+  line-height: inherit; /* 2 */
+}
+/*
+1. Add the correct height in Firefox.
+2. Correct the inheritance of border color in Firefox. (https://bugzilla.mozilla.org/show_bug.cgi?id=190655)
+3. Ensure horizontal rules are visible by default.
+*/
+hr {
+  height: 0; /* 1 */
+  color: inherit; /* 2 */
+  border-top-width: 1px; /* 3 */
+}
+/*
+Add the correct text decoration in Chrome, Edge, and Safari.
+*/
+abbr:where([title]) {
+  -webkit-text-decoration: underline dotted;
+          text-decoration: underline dotted;
+}
+/*
+Remove the default font size and weight for headings.
+*/
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+/*
+Reset links to optimize for opt-in styling instead of opt-out.
+*/
+a {
+  color: inherit;
+  text-decoration: inherit;
+}
+/*
+Add the correct font weight in Edge and Safari.
+*/
+b,
+strong {
+  font-weight: bolder;
+}
+/*
+1. Use the user's configured `mono` font-family by default.
+2. Use the user's configured `mono` font-feature-settings by default.
+3. Use the user's configured `mono` font-variation-settings by default.
+4. Correct the odd `em` font sizing in all browsers.
+*/
+code,
+kbd,
+samp,
+pre {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; /* 1 */
+  font-feature-settings: normal; /* 2 */
+  font-variation-settings: normal; /* 3 */
+  font-size: 1em; /* 4 */
+}
+/*
+Add the correct font size in all browsers.
+*/
+small {
+  font-size: 80%;
+}
+/*
+Prevent `sub` and `sup` elements from affecting the line height in all browsers.
+*/
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+sub {
+  bottom: -0.25em;
+}
+sup {
+  top: -0.5em;
+}
+/*
+1. Remove text indentation from table contents in Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=999088, https://bugs.webkit.org/show_bug.cgi?id=201297)
+2. Correct table border color inheritance in all Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=935729, https://bugs.webkit.org/show_bug.cgi?id=195016)
+3. Remove gaps between table borders by default.
+*/
+table {
+  text-indent: 0; /* 1 */
+  border-color: inherit; /* 2 */
+  border-collapse: collapse; /* 3 */
+}
+/*
+1. Change the font styles in all browsers.
+2. Remove the margin in Firefox and Safari.
+3. Remove default padding in all browsers.
+*/
+button,
+input,
+optgroup,
+select,
+textarea {
+  font-family: inherit; /* 1 */
+  font-feature-settings: inherit; /* 1 */
+  font-variation-settings: inherit; /* 1 */
+  font-size: 100%; /* 1 */
+  font-weight: inherit; /* 1 */
+  line-height: inherit; /* 1 */
+  letter-spacing: inherit; /* 1 */
+  color: inherit; /* 1 */
+  margin: 0; /* 2 */
+  padding: 0; /* 3 */
+}
+/*
+Remove the inheritance of text transform in Edge and Firefox.
+*/
+button,
+select {
+  text-transform: none;
+}
+/*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Remove default button styles.
+*/
+button,
+input:where([type='button']),
+input:where([type='reset']),
+input:where([type='submit']) {
+  -webkit-appearance: button; /* 1 */
+  background-color: transparent; /* 2 */
+  background-image: none; /* 2 */
+}
+/*
+Use the modern Firefox focus style for all focusable elements.
+*/
+:-moz-focusring {
+  outline: auto;
+}
+/*
+Remove the additional `:invalid` styles in Firefox. (https://github.com/mozilla/gecko-dev/blob/2f9eacd9d3d995c937b4251a5557d95d494c9be1/layout/style/res/forms.css#L728-L737)
+*/
+:-moz-ui-invalid {
+  box-shadow: none;
+}
+/*
+Add the correct vertical alignment in Chrome and Firefox.
+*/
+progress {
+  vertical-align: baseline;
+}
+/*
+Correct the cursor style of increment and decrement buttons in Safari.
+*/
+::-webkit-inner-spin-button,
+::-webkit-outer-spin-button {
+  height: auto;
+}
+/*
+1. Correct the odd appearance in Chrome and Safari.
+2. Correct the outline style in Safari.
+*/
+[type='search'] {
+  -webkit-appearance: textfield; /* 1 */
+  outline-offset: -2px; /* 2 */
+}
+/*
+Remove the inner padding in Chrome and Safari on macOS.
+*/
+::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+/*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Change font properties to `inherit` in Safari.
+*/
+::-webkit-file-upload-button {
+  -webkit-appearance: button; /* 1 */
+  font: inherit; /* 2 */
+}
+/*
+Add the correct display in Chrome and Safari.
+*/
+summary {
+  display: list-item;
+}
+/*
+Removes the default spacing and border for appropriate elements.
+*/
+blockquote,
+dl,
+dd,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+hr,
+figure,
+p,
+pre {
+  margin: 0;
+}
+fieldset {
+  margin: 0;
+  padding: 0;
+}
+legend {
+  padding: 0;
+}
+ol,
+ul,
+menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+/*
+Reset default styling for dialogs.
+*/
+dialog {
+  padding: 0;
+}
+/*
+Prevent resizing textareas horizontally by default.
+*/
+textarea {
+  resize: vertical;
+}
+/*
+1. Reset the default placeholder opacity in Firefox. (https://github.com/tailwindlabs/tailwindcss/issues/3300)
+2. Set the default placeholder color to the user's configured gray 400 color.
+*/
+input::-moz-placeholder, textarea::-moz-placeholder {
+  opacity: 1; /* 1 */
+  color: #9ca3af; /* 2 */
+}
+input::placeholder,
+textarea::placeholder {
+  opacity: 1; /* 1 */
+  color: #9ca3af; /* 2 */
+}
+/*
+Set the default cursor for buttons.
+*/
+button,
+[role="button"] {
+  cursor: pointer;
+}
+/*
+Make sure disabled buttons don't get the pointer cursor.
+*/
+:disabled {
+  cursor: default;
+}
+/*
+1. Make replaced elements `display: block` by default. (https://github.com/mozdevs/cssremedy/issues/14)
+2. Add `vertical-align: middle` to align replaced elements more sensibly by default. (https://github.com/jensimmons/cssremedy/issues/14#issuecomment-634934210)
+   This can trigger a poorly considered lint error in some tools but is included by design.
+*/
+img,
+svg,
+video,
+canvas,
+audio,
+iframe,
+embed,
+object {
+  display: block; /* 1 */
+  vertical-align: middle; /* 2 */
+}
+/*
+Constrain images and videos to the parent width and preserve their intrinsic aspect ratio. (https://github.com/mozdevs/cssremedy/issues/14)
+*/
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+/* Make elements with the HTML hidden attribute stay hidden by default */
+[hidden]:where(:not([hidden="until-found"])) {
+  display: none;
+}
+.pointer-events-none{
+  pointer-events: none;
+}
+.fixed{
+  position: fixed;
+}
+.absolute{
+  position: absolute;
+}
+.relative{
+  position: relative;
+}
+.sticky{
+  position: sticky;
+}
+.bottom-0{
+  bottom: 0px;
+}
+.left-0{
+  left: 0px;
+}
+.left-3{
+  left: 0.75rem;
+}
+.right-0{
+  right: 0px;
+}
+.top-0{
+  top: 0px;
+}
+.top-1\/2{
+  top: 50%;
+}
+.-z-10{
+  z-index: -10;
+}
+.z-50{
+  z-index: 50;
+}
+.mx-2{
+  margin-left: 0.5rem;
+  margin-right: 0.5rem;
+}
+.mb-lg{
+  margin-bottom: 40px;
+}
+.mb-xs{
+  margin-bottom: 8px;
+}
+.ml-\[280px\]{
+  margin-left: 280px;
+}
+.ml-md{
+  margin-left: 24px;
+}
+.mt-1{
+  margin-top: 0.25rem;
+}
+.mt-auto{
+  margin-top: auto;
+}
+.mt-lg{
+  margin-top: 40px;
+}
+.flex{
+  display: flex;
+}
+.table{
+  display: table;
+}
+.hidden{
+  display: none;
+}
+.h-10{
+  height: 2.5rem;
+}
+.h-16{
+  height: 4rem;
+}
+.h-2{
+  height: 0.5rem;
+}
+.h-6{
+  height: 1.5rem;
+}
+.h-64{
+  height: 16rem;
+}
+.h-8{
+  height: 2rem;
+}
+.h-96{
+  height: 24rem;
+}
+.h-screen{
+  height: 100vh;
+}
+.min-h-screen{
+  min-height: 100vh;
+}
+.w-10{
+  width: 2.5rem;
+}
+.w-2{
+  width: 0.5rem;
+}
+.w-6{
+  width: 1.5rem;
+}
+.w-64{
+  width: 16rem;
+}
+.w-8{
+  width: 2rem;
+}
+.w-96{
+  width: 24rem;
+}
+.w-\[1px\]{
+  width: 1px;
+}
+.w-\[280px\]{
+  width: 280px;
+}
+.w-full{
+  width: 100%;
+}
+.max-w-xl{
+  max-width: 36rem;
+}
+.flex-1{
+  flex: 1 1 0%;
+}
+.border-collapse{
+  border-collapse: collapse;
+}
+.-translate-y-1\/2{
+  --tw-translate-y: -50%;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+.transform{
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+.flex-col{
+  flex-direction: column;
+}
+.items-center{
+  align-items: center;
+}
+.justify-center{
+  justify-content: center;
+}
+.justify-between{
+  justify-content: space-between;
+}
+.gap-1{
+  gap: 0.25rem;
+}
+.gap-2{
+  gap: 0.5rem;
+}
+.gap-md{
+  gap: 24px;
+}
+.gap-sm{
+  gap: 16px;
+}
+.space-y-md > :not([hidden]) ~ :not([hidden]){
+  --tw-space-y-reverse: 0;
+  margin-top: calc(24px * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(24px * var(--tw-space-y-reverse));
+}
+.divide-y > :not([hidden]) ~ :not([hidden]){
+  --tw-divide-y-reverse: 0;
+  border-top-width: calc(1px * calc(1 - var(--tw-divide-y-reverse)));
+  border-bottom-width: calc(1px * var(--tw-divide-y-reverse));
+}
+.divide-outline-variant\/30 > :not([hidden]) ~ :not([hidden]){
+  border-color: rgb(69 70 77 / 0.3);
+}
+.overflow-hidden{
+  overflow: hidden;
+}
+.overflow-x-auto{
+  overflow-x: auto;
+}
+.overflow-y-auto{
+  overflow-y: auto;
+}
+.whitespace-nowrap{
+  white-space: nowrap;
+}
+.rounded-full{
+  border-radius: 9999px;
+}
+.rounded-lg{
+  border-radius: 8px;
+}
+.rounded-xl{
+  border-radius: 12px;
+}
+.border{
+  border-width: 1px;
+}
+.border-b{
+  border-bottom-width: 1px;
+}
+.border-r{
+  border-right-width: 1px;
+}
+.border-t{
+  border-top-width: 1px;
+}
+.border-none{
+  border-style: none;
+}
+.border-blue-500\/20{
+  border-color: rgb(59 130 246 / 0.2);
+}
+.border-emerald-500\/20{
+  border-color: rgb(16 185 129 / 0.2);
+}
+.border-outline-variant{
+  --tw-border-opacity: 1;
+  border-color: rgb(69 70 77 / var(--tw-border-opacity, 1));
+}
+.bg-amber-500{
+  --tw-bg-opacity: 1;
+  background-color: rgb(245 158 11 / var(--tw-bg-opacity, 1));
+}
+.bg-background{
+  --tw-bg-opacity: 1;
+  background-color: rgb(5 20 36 / var(--tw-bg-opacity, 1));
+}
+.bg-blue-500\/10{
+  background-color: rgb(59 130 246 / 0.1);
+}
+.bg-emerald-500\/10{
+  background-color: rgb(16 185 129 / 0.1);
+}
+.bg-outline-variant{
+  --tw-bg-opacity: 1;
+  background-color: rgb(69 70 77 / var(--tw-bg-opacity, 1));
+}
+.bg-red-500{
+  --tw-bg-opacity: 1;
+  background-color: rgb(239 68 68 / var(--tw-bg-opacity, 1));
+}
+.bg-secondary{
+  --tw-bg-opacity: 1;
+  background-color: rgb(173 198 255 / var(--tw-bg-opacity, 1));
+}
+.bg-secondary-container{
+  --tw-bg-opacity: 1;
+  background-color: rgb(5 102 217 / var(--tw-bg-opacity, 1));
+}
+.bg-secondary\/5{
+  background-color: rgb(173 198 255 / 0.05);
+}
+.bg-surface-container{
+  --tw-bg-opacity: 1;
+  background-color: rgb(18 33 49 / var(--tw-bg-opacity, 1));
+}
+.bg-surface-container-high\/50{
+  background-color: rgb(28 43 60 / 0.5);
+}
+.bg-surface-container-highest{
+  --tw-bg-opacity: 1;
+  background-color: rgb(39 54 71 / var(--tw-bg-opacity, 1));
+}
+.bg-surface-container-low{
+  --tw-bg-opacity: 1;
+  background-color: rgb(13 28 45 / var(--tw-bg-opacity, 1));
+}
+.bg-surface-container-lowest{
+  --tw-bg-opacity: 1;
+  background-color: rgb(1 15 31 / var(--tw-bg-opacity, 1));
+}
+.bg-tertiary{
+  --tw-bg-opacity: 1;
+  background-color: rgb(78 222 163 / var(--tw-bg-opacity, 1));
+}
+.bg-tertiary\/5{
+  background-color: rgb(78 222 163 / 0.05);
+}
+.object-cover{
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.p-md{
+  padding: 24px;
+}
+.p-xl{
+  padding: 64px;
+}
+.px-2{
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+}
+.px-3{
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+}
+.px-4{
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+.px-md{
+  padding-left: 24px;
+  padding-right: 24px;
+}
+.px-sm{
+  padding-left: 16px;
+  padding-right: 16px;
+}
+.py-1{
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+}
+.py-2{
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+.py-3{
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+.py-4{
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+.py-xs{
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+.pl-10{
+  padding-left: 2.5rem;
+}
+.pl-2{
+  padding-left: 0.5rem;
+}
+.pr-4{
+  padding-right: 1rem;
+}
+.pt-md{
+  padding-top: 24px;
+}
+.text-left{
+  text-align: left;
+}
+.font-display{
+  font-family: Hanken Grotesk, sans-serif;
+}
+.font-label-sm{
+  font-family: JetBrains Mono, monospace;
+}
+.text-\[10px\]{
+  font-size: 10px;
+}
+.text-\[16px\]{
+  font-size: 16px;
+}
+.text-body-md{
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+.text-headline-lg{
+  font-size: 2rem;
+  line-height: 2.5rem;
+}
+.text-headline-md{
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+}
+.text-label-sm{
+  font-size: 0.75rem;
+  line-height: 1rem;
+}
+.text-sm{
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+.text-xs{
+  font-size: 0.75rem;
+  line-height: 1rem;
+}
+.font-bold{
+  font-weight: 700;
+}
+.font-medium{
+  font-weight: 500;
+}
+.font-semibold{
+  font-weight: 600;
+}
+.uppercase{
+  text-transform: uppercase;
+}
+.leading-none{
+  line-height: 1;
+}
+.tracking-wider{
+  letter-spacing: 0.05em;
+}
+.text-amber-500{
+  --tw-text-opacity: 1;
+  color: rgb(245 158 11 / var(--tw-text-opacity, 1));
+}
+.text-blue-400{
+  --tw-text-opacity: 1;
+  color: rgb(96 165 250 / var(--tw-text-opacity, 1));
+}
+.text-emerald-400{
+  --tw-text-opacity: 1;
+  color: rgb(52 211 153 / var(--tw-text-opacity, 1));
+}
+.text-on-secondary-container{
+  --tw-text-opacity: 1;
+  color: rgb(230 236 255 / var(--tw-text-opacity, 1));
+}
+.text-on-surface{
+  --tw-text-opacity: 1;
+  color: rgb(212 228 250 / var(--tw-text-opacity, 1));
+}
+.text-on-surface-variant{
+  --tw-text-opacity: 1;
+  color: rgb(198 198 205 / var(--tw-text-opacity, 1));
+}
+.text-outline-variant{
+  --tw-text-opacity: 1;
+  color: rgb(69 70 77 / var(--tw-text-opacity, 1));
+}
+.text-primary{
+  --tw-text-opacity: 1;
+  color: rgb(190 198 224 / var(--tw-text-opacity, 1));
+}
+.text-red-400{
+  --tw-text-opacity: 1;
+  color: rgb(248 113 113 / var(--tw-text-opacity, 1));
+}
+.text-secondary{
+  --tw-text-opacity: 1;
+  color: rgb(173 198 255 / var(--tw-text-opacity, 1));
+}
+.text-tertiary{
+  --tw-text-opacity: 1;
+  color: rgb(78 222 163 / var(--tw-text-opacity, 1));
+}
+.text-white{
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}
+.shadow{
+  --tw-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+.shadow-2xl{
+  --tw-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+  --tw-shadow-colored: 0 25px 50px -12px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+.shadow-\[0_0_8px_\#4edea3\]{
+  --tw-shadow: 0 0 8px #4edea3;
+  --tw-shadow-colored: 0 0 8px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+.shadow-\[0_0_8px_\#adc6ff\]{
+  --tw-shadow: 0 0 8px #adc6ff;
+  --tw-shadow-colored: 0 0 8px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+.shadow-\[0_0_8px_\#ef4444\]{
+  --tw-shadow: 0 0 8px #ef4444;
+  --tw-shadow-colored: 0 0 8px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+.shadow-\[0_0_8px_\#f59e0b\]{
+  --tw-shadow: 0 0 8px #f59e0b;
+  --tw-shadow-colored: 0 0 8px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+.shadow-lg{
+  --tw-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+.shadow-sm{
+  --tw-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --tw-shadow-colored: 0 1px 2px 0 var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+.shadow-blue-900\/20{
+  --tw-shadow-color: rgb(30 58 138 / 0.2);
+  --tw-shadow: var(--tw-shadow-colored);
+}
+.ring{
+  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(3px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);
+}
+.ring-1{
+  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);
+}
+.ring-outline-variant{
+  --tw-ring-opacity: 1;
+  --tw-ring-color: rgb(69 70 77 / var(--tw-ring-opacity, 1));
+}
+.blur-\[100px\]{
+  --tw-blur: blur(100px);
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
+}
+.blur-\[120px\]{
+  --tw-blur: blur(120px);
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
+}
+.transition-all{
+  transition-property: all;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+.transition-colors{
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+.transition-transform{
+  transition-property: transform;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+.duration-200{
+  transition-duration: 200ms;
+}
+/* ============================================================
+   Theme tokens. Values are stored as "R G B" triplets so that
+   Tailwind opacity modifiers (bg-secondary/5, bg-white/[0.03])
+   continue to work. Dark is the default; .light overrides it.
+   ============================================================ */
+:root,
+.dark {
+  --color-secondary-container: 5 102 217; /* #0566d9 */
+  --color-on-tertiary-container: 0 147 101; /* #009365 */
+  --color-outline: 144 144 151; /* #909097 */
+  --color-primary-fixed-dim: 190 198 224; /* #bec6e0 */
+  --color-primary-container: 15 23 42; /* #0f172a */
+  --color-inverse-on-surface: 35 49 67; /* #233143 */
+  --color-surface-dim: 5 20 36; /* #051424 */
+  --color-on-primary-container: 121 128 152; /* #798098 */
+  --color-on-secondary-fixed: 0 26 66; /* #001a42 */
+  --color-on-background: 212 228 250; /* #d4e4fa */
+  --color-on-tertiary-fixed: 0 33 19; /* #002113 */
+  --color-background: 5 20 36; /* #051424 */
+  --color-error: 255 180 171; /* #ffb4ab */
+  --color-surface-container-highest: 39 54 71; /* #273647 */
+  --color-surface: 5 20 36; /* #051424 */
+  --color-surface-bright: 44 58 76; /* #2c3a4c */
+  --color-error-container: 147 0 10; /* #93000a */
+  --color-tertiary: 78 222 163; /* #4edea3 */
+  --color-on-surface-variant: 198 198 205; /* #c6c6cd */
+  --color-on-surface: 212 228 250; /* #d4e4fa */
+  --color-on-primary-fixed-variant: 63 70 92; /* #3f465c */
+  --color-inverse-surface: 212 228 250; /* #d4e4fa */
+  --color-on-secondary: 0 46 106; /* #002e6a */
+  --color-on-secondary-fixed-variant: 0 67 149; /* #004395 */
+  --color-inverse-primary: 86 94 116; /* #565e74 */
+  --color-on-tertiary-fixed-variant: 0 82 54; /* #005236 */
+  --color-outline-variant: 69 70 77; /* #45464d */
+  --color-primary-fixed: 218 226 253; /* #dae2fd */
+  --color-surface-container-lowest: 1 15 31; /* #010f1f */
+  --color-secondary-fixed: 216 226 255; /* #d8e2ff */
+  --color-on-primary-fixed: 19 27 46; /* #131b2e */
+  --color-secondary-fixed-dim: 173 198 255; /* #adc6ff */
+  --color-surface-tint: 190 198 224; /* #bec6e0 */
+  --color-on-error-container: 255 218 214; /* #ffdad6 */
+  --color-surface-variant: 39 54 71; /* #273647 */
+  --color-secondary: 173 198 255; /* #adc6ff */
+  --color-on-error: 105 0 5; /* #690005 */
+  --color-surface-container-low: 13 28 45; /* #0d1c2d */
+  --color-primary: 190 198 224; /* #bec6e0 */
+  --color-surface-container-high: 28 43 60; /* #1c2b3c */
+  --color-tertiary-container: 0 28 16; /* #001c10 */
+  --color-surface-container: 18 33 49; /* #122131 */
+  --color-on-tertiary: 0 56 36; /* #003824 */
+  --color-on-primary: 40 48 68; /* #283044 */
+  --color-on-secondary-container: 230 236 255; /* #e6ecff */
+  --color-tertiary-fixed-dim: 78 222 163; /* #4edea3 */
+  --color-tertiary-fixed: 111 251 190; /* #6ffbbe */
+
+  /* Component surfaces (dark) */
+  --glass-bg: 18 33 49; /* rgba(18,33,49,0.7) */
+  --glass-alpha: 0.7;
+  --glass-border: 69 70 77; /* rgba(69,70,77,0.5) */
+  --glass-border-alpha: 0.5;
+  --scrollbar-track: 5 20 36; /* #051424 */
+  --scrollbar-thumb: 39 54 71; /* #273647 */
+  --scrollbar-thumb-hover: 69 70 77; /* #45464d */
+
+  /* Status glow opacity (visible in dark, suppressed in light) */
+  --status-glow: 1;
+  /* Row hover tint base (white in dark, ink in light) */
+  --row-hover: 255 255 255;
+
+  /* Native UI (scrollbars, inputs, autofill) follows the theme. */
+  color-scheme: dark;
+  /* Native form controls (checkbox/radio/range/progress) follow the theme. */
+  accent-color: rgb(var(--color-secondary));
+  caret-color: rgb(var(--color-secondary));
+}
+.light {
+  --color-secondary-container: 33 112 228; /* #2170e4 */
+  --color-on-tertiary-container: 0 150 104; /* #009668 */
+  --color-outline: 118 119 125; /* #76777d */
+  --color-primary-fixed-dim: 190 198 224; /* #bec6e0 */
+  --color-primary-container: 19 27 46; /* #131b2e */
+  --color-inverse-on-surface: 239 241 243; /* #eff1f3 */
+  --color-surface-dim: 216 218 220; /* #d8dadc */
+  --color-on-primary-container: 124 131 155; /* #7c839b */
+  --color-on-secondary-fixed: 0 26 66; /* #001a42 */
+  --color-on-background: 25 28 30; /* #191c1e */
+  --color-on-tertiary-fixed: 0 33 19; /* #002113 */
+  --color-background: 247 249 251; /* #f7f9fb */
+  --color-error: 186 26 26; /* #ba1a1a */
+  --color-surface-container-highest: 224 227 229; /* #e0e3e5 */
+  --color-surface: 247 249 251; /* #f7f9fb */
+  --color-surface-bright: 247 249 251; /* #f7f9fb */
+  --color-error-container: 255 218 214; /* #ffdad6 */
+  --color-tertiary: 0 0 0; /* #000000 */
+  --color-on-surface-variant: 69 70 77; /* #45464d */
+  --color-on-surface: 25 28 30; /* #191c1e */
+  --color-on-primary-fixed-variant: 63 70 92; /* #3f465c */
+  --color-inverse-surface: 45 49 51; /* #2d3133 */
+  --color-on-secondary: 255 255 255; /* #ffffff */
+  --color-on-secondary-fixed-variant: 0 67 149; /* #004395 */
+  --color-inverse-primary: 190 198 224; /* #bec6e0 */
+  --color-on-tertiary-fixed-variant: 0 82 54; /* #005236 */
+  --color-outline-variant: 198 198 205; /* #c6c6cd */
+  --color-primary-fixed: 218 226 253; /* #dae2fd */
+  --color-surface-container-lowest: 255 255 255; /* #ffffff */
+  --color-secondary-fixed: 216 226 255; /* #d8e2ff */
+  --color-on-primary-fixed: 19 27 46; /* #131b2e */
+  --color-secondary-fixed-dim: 173 198 255; /* #adc6ff */
+  --color-surface-tint: 86 94 116; /* #565e74 */
+  --color-on-error-container: 147 0 10; /* #93000a */
+  --color-surface-variant: 224 227 229; /* #e0e3e5 */
+  --color-secondary: 0 88 190; /* #0058be */
+  --color-on-error: 255 255 255; /* #ffffff */
+  --color-surface-container-low: 242 244 246; /* #f2f4f6 */
+  --color-primary: 0 0 0; /* #000000 */
+  --color-surface-container-high: 230 232 234; /* #e6e8ea */
+  --color-tertiary-container: 0 33 19; /* #002113 */
+  --color-surface-container: 236 238 240; /* #eceef0 */
+  --color-on-tertiary: 255 255 255; /* #ffffff */
+  --color-on-primary: 255 255 255; /* #ffffff */
+  --color-on-secondary-container: 254 252 255; /* #fefcff */
+  --color-tertiary-fixed-dim: 78 222 163; /* #4edea3 */
+  --color-tertiary-fixed: 111 251 190; /* #6ffbbe */
+
+  /* Component surfaces (light) */
+  --glass-bg: 255 255 255; /* solid card */
+  --glass-alpha: 0.85;
+  --glass-border: 198 198 205; /* #c6c6cd */
+  --glass-border-alpha: 1;
+  --scrollbar-track: 241 245 249; /* #f1f5f9 */
+  --scrollbar-thumb: 203 213 225; /* #cbd5e1 */
+  --scrollbar-thumb-hover: 148 163 184; /* #94a3b8 */
+
+  --status-glow: 0;
+  --row-hover: 25 28 30; /* ink */
+
+  /* Native UI (scrollbars, inputs, autofill) follows the theme. */
+  color-scheme: light;
+  /* Native form controls (checkbox/radio/range/progress) follow the theme. */
+  accent-color: rgb(var(--color-secondary));
+  caret-color: rgb(var(--color-secondary));
+}
+body {
+  background-color: rgb(var(--color-background));
+  color: rgb(var(--color-on-surface));
+  font-family: 'Hanken Grotesk', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease;
+}
+.material-symbols-outlined {
+  vertical-align: middle;
+}
+.glass-panel {
+  background: rgb(var(--glass-bg) / var(--glass-alpha));
+  backdrop-filter: blur(12px);
+  border: 1px solid rgb(var(--glass-border) / var(--glass-border-alpha));
+}
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgb(var(--scrollbar-track));
+}
+::-webkit-scrollbar-thumb {
+  background: rgb(var(--scrollbar-thumb));
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(var(--scrollbar-thumb-hover));
+}
+/* ============================================================
+   Native form-control compatibility with color-scheme.
+   color-scheme handles caret/scrollbar/spinner chrome, but
+   placeholder + autofill still need explicit theme tokens
+   because browsers paint autofill with a hardcoded color
+   that ignores both color-scheme and background utilities.
+   ============================================================ */
+input,
+textarea,
+select {
+  color: rgb(var(--color-on-surface));
+}
+::-moz-placeholder {
+  color: rgb(var(--color-on-surface-variant));
+  opacity: 1; /* Firefox dims placeholders by default. */
+}
+::placeholder {
+  color: rgb(var(--color-on-surface-variant));
+  opacity: 1; /* Firefox dims placeholders by default. */
+}
+/* Keep autofilled fields on-theme (Chrome/Safari/Edge). */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+textarea:-webkit-autofill,
+select:-webkit-autofill {
+  -webkit-text-fill-color: rgb(var(--color-on-surface));
+  caret-color: rgb(var(--color-secondary));
+  /* Paint the themed surface over the UA autofill background. */
+  box-shadow: 0 0 0 1000px rgb(var(--color-surface-container-lowest)) inset;
+  -webkit-transition: background-color 5000s ease-in-out 0s;
+  transition: background-color 5000s ease-in-out 0s;
+}
+.hover\:translate-x-1:hover{
+  --tw-translate-x: 0.25rem;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+.hover\:bg-blue-600:hover{
+  --tw-bg-opacity: 1;
+  background-color: rgb(37 99 235 / var(--tw-bg-opacity, 1));
+}
+.hover\:bg-surface-container-highest:hover{
+  --tw-bg-opacity: 1;
+  background-color: rgb(39 54 71 / var(--tw-bg-opacity, 1));
+}
+.hover\:bg-white\/\[0\.03\]:hover{
+  background-color: rgb(255 255 255 / 0.03);
+}
+.hover\:text-primary:hover{
+  --tw-text-opacity: 1;
+  color: rgb(190 198 224 / var(--tw-text-opacity, 1));
+}
+.focus\:ring-2:focus{
+  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);
+}
+.focus\:ring-secondary-container:focus{
+  --tw-ring-opacity: 1;
+  --tw-ring-color: rgb(5 102 217 / var(--tw-ring-opacity, 1));
+}
+.active\:scale-95:active{
+  --tw-scale-x: .95;
+  --tw-scale-y: .95;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+.active\:scale-\[0\.98\]:active{
+  --tw-scale-x: 0.98;
+  --tw-scale-y: 0.98;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+.group:focus-within .group-focus-within\:text-primary{
+  --tw-text-opacity: 1;
+  color: rgb(190 198 224 / var(--tw-text-opacity, 1));
+}
+.group:hover .group-hover\:text-primary{
+  --tw-text-opacity: 1;
+  color: rgb(190 198 224 / var(--tw-text-opacity, 1));
+}
+@media (min-width: 768px){
+  .md\:flex-row{
+    flex-direction: row;
+  }
+  .md\:items-end{
+    align-items: flex-end;
+  }
+}
+@media (min-width: 1024px){
+  .lg\:block{
+    display: block;
+  }
+  .lg\:p-lg{
+    padding: 40px;
+  }
+}
+</style></head>
+  <body>
+    <div id="app" data-v-app=""><div class="flex min-h-screen bg-background text-on-surface"><aside class="fixed left-0 top-0 z-50 flex h-screen w-[280px] flex-col gap-md overflow-y-auto border-r border-outline-variant bg-surface-container-low p-md"><div class="mb-lg flex items-center gap-sm"><div class="flex h-10 w-10 items-center justify-center rounded-lg bg-secondary-container"><span class="material-symbols-outlined text-on-secondary-container" style="font-variation-settings: &quot;FILL&quot; 1, &quot;wght&quot; 400, &quot;GRAD&quot; 0, &quot;opsz&quot; 24;">hub</span></div><div><h1 class="font-display text-headline-md font-bold leading-none text-primary"> Nexus Ultra </h1><p class="mt-1 font-display text-label-sm uppercase tracking-wider text-on-surface-variant"> Developer Portal </p></div></div><nav class="flex flex-col gap-1"><a href="http://127.0.0.1:5173/#" class="group flex items-center gap-sm rounded-lg px-sm py-xs transition-all duration-200 text-on-surface-variant hover:bg-surface-container-highest"><span class="material-symbols-outlined group-hover:text-primary" style="font-variation-settings: &quot;FILL&quot; 0, &quot;wght&quot; 400, &quot;GRAD&quot; 0, &quot;opsz&quot; 24;">dashboard</span><span class="font-display text-body-md">Summary</span></a><a href="http://127.0.0.1:5173/#" class="group flex items-center gap-sm rounded-lg px-sm py-xs transition-all duration-200 transform bg-secondary-container text-on-secondary-container transition-transform active:scale-95"><span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1, &quot;wght&quot; 400, &quot;GRAD&quot; 0, &quot;opsz&quot; 24;">fit_page_height</span><span class="font-display text-body-md font-medium">Pull Requests</span></a></nav><div class="mt-lg"><p class="mb-xs px-sm font-display text-label-sm uppercase text-on-surface-variant"> Stats Overview </p><div class="flex flex-col gap-2"><div class="flex items-center justify-between rounded-lg bg-surface-container px-sm py-2"><span class="text-body-md text-on-surface-variant">Total PRs</span><span class="font-label-sm font-bold text-primary">42</span></div><div class="flex items-center justify-between rounded-lg bg-surface-container px-sm py-2"><span class="text-body-md text-on-surface-variant">Mine</span><span class="font-label-sm font-bold text-primary">12</span></div><div class="flex items-center justify-between rounded-lg bg-surface-container px-sm py-2"><span class="text-body-md text-on-surface-variant">Approved</span><span class="font-label-sm font-bold text-tertiary">28</span></div></div></div><button class="mt-lg flex w-full items-center justify-center gap-sm rounded-lg bg-secondary-container py-3 font-display text-body-md font-bold text-white shadow-lg shadow-blue-900/20 transition-all hover:bg-blue-600 active:scale-[0.98]"><span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 0, &quot;wght&quot; 400, &quot;GRAD&quot; 0, &quot;opsz&quot; 24;">add_circle</span> New Pull Request </button><div class="mt-auto flex flex-col gap-1 border-t border-outline-variant pt-md"><a href="http://127.0.0.1:5173/#" class="group flex items-center gap-sm rounded-lg px-sm py-xs transition-all duration-200 text-on-surface-variant hover:bg-surface-container-highest"><span class="material-symbols-outlined group-hover:text-primary" style="font-variation-settings: &quot;FILL&quot; 0, &quot;wght&quot; 400, &quot;GRAD&quot; 0, &quot;opsz&quot; 24;">menu_book</span><span class="font-display text-body-md">Documentation</span></a><a href="http://127.0.0.1:5173/#" class="group flex items-center gap-sm rounded-lg px-sm py-xs transition-all duration-200 text-on-surface-variant hover:bg-surface-container-highest"><span class="material-symbols-outlined group-hover:text-primary" style="font-variation-settings: &quot;FILL&quot; 0, &quot;wght&quot; 400, &quot;GRAD&quot; 0, &quot;opsz&quot; 24;">contact_support</span><span class="font-display text-body-md">Support</span></a></div></aside><div class="ml-[280px] flex flex-1 flex-col"><header class="sticky top-0 z-50 flex h-16 w-full items-center justify-between border-b border-outline-variant bg-surface-container px-md shadow-sm"><div class="flex flex-1 items-center gap-md"><div class="group relative w-full max-w-xl"><span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant transition-colors group-focus-within:text-primary" style="font-variation-settings: &quot;FILL&quot; 0, &quot;wght&quot; 400, &quot;GRAD&quot; 0, &quot;opsz&quot; 24;">search</span><input class="w-full rounded-lg border-none bg-surface-container-lowest py-2 pl-10 pr-4 text-body-md text-on-surface ring-1 ring-outline-variant transition-all focus:ring-2 focus:ring-secondary-container" placeholder="Search pull requests, repos, or jira tags..." type="text"></div></div><div class="ml-md flex items-center gap-sm"><button type="button" aria-label="Switch to light theme" title="Switch to light theme" class="flex h-10 w-10 items-center justify-center rounded-full text-on-surface-variant transition-colors hover:bg-surface-container-highest hover:text-primary"><span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 0, &quot;wght&quot; 400, &quot;GRAD&quot; 0, &quot;opsz&quot; 24;">light_mode</span></button><button class="flex h-10 w-10 items-center justify-center rounded-full text-on-surface-variant transition-colors hover:bg-surface-container-highest"><span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 0, &quot;wght&quot; 400, &quot;GRAD&quot; 0, &quot;opsz&quot; 24;">notifications</span></button><button class="flex h-10 w-10 items-center justify-center rounded-full text-on-surface-variant transition-colors hover:bg-surface-container-highest"><span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 0, &quot;wght&quot; 400, &quot;GRAD&quot; 0, &quot;opsz&quot; 24;">settings</span></button><button class="flex h-10 w-10 items-center justify-center rounded-full text-on-surface-variant transition-colors hover:bg-surface-container-highest"><span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 0, &quot;wght&quot; 400, &quot;GRAD&quot; 0, &quot;opsz&quot; 24;">help</span></button><div class="mx-2 h-8 w-[1px] bg-outline-variant"></div><div class="flex items-center gap-2 pl-2"><img src="./Nexus Ultra _ Pull Request Dashboard_files/unnamed.png" alt="Alex Chen" class="rounded-full object-cover h-8 w-8 text-xs border border-outline-variant"><span class="hidden font-display text-body-md font-medium text-on-surface lg:block"> Alex Chen </span></div></div></header><main class="flex-1 space-y-md p-md lg:p-lg"><div class="flex flex-col justify-between gap-md md:flex-row md:items-end"><div><h2 class="font-display text-headline-lg font-bold text-on-surface"> Pull Requests </h2><p class="mt-1 flex items-center gap-2 font-label-sm text-on-surface-variant"><span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &quot;FILL&quot; 0, &quot;wght&quot; 400, &quot;GRAD&quot; 0, &quot;opsz&quot; 24;">schedule</span> Last updated: Oct 24, 2023 at 14:45 GMT </p></div><div class="flex gap-2"><button class="rounded-lg border border-outline-variant px-4 py-2 font-display text-body-md text-on-surface transition-colors hover:bg-surface-container-highest"> Export CSV </button><button class="flex items-center gap-2 rounded-lg border border-outline-variant bg-surface-container-highest px-4 py-2 font-display text-body-md text-on-surface"><span class="material-symbols-outlined text-sm" style="font-variation-settings: &quot;FILL&quot; 0, &quot;wght&quot; 400, &quot;GRAD&quot; 0, &quot;opsz&quot; 24;">filter_list</span> Filters </button></div></div><section class="glass-panel overflow-hidden rounded-xl shadow-2xl"><div class="overflow-x-auto"><table class="w-full border-collapse text-left"><thead class="border-b border-outline-variant bg-surface-container-high/50"><tr><th class="px-md py-4 font-display text-label-sm font-bold uppercase tracking-wider text-on-surface-variant">Repo</th><th class="px-md py-4 font-display text-label-sm font-bold uppercase tracking-wider text-on-surface-variant">Status</th><th class="px-md py-4 font-display text-label-sm font-bold uppercase tracking-wider text-on-surface-variant">Reference</th><th class="px-md py-4 font-display text-label-sm font-bold uppercase tracking-wider text-on-surface-variant">Owner</th><th class="px-md py-4 font-display text-label-sm font-bold uppercase tracking-wider text-on-surface-variant">Flow</th><th class="px-md py-4 font-display text-label-sm font-bold uppercase tracking-wider text-on-surface-variant w-full">Title</th></tr></thead><tbody class="divide-y divide-outline-variant/30"><tr class="group transition-all duration-200 hover:translate-x-1 hover:bg-white/[0.03] light:hover:bg-surface-container-low"><td class="whitespace-nowrap px-md py-4"><span class="rounded-full border px-2 py-1 font-label-sm text-xs font-bold border-blue-500/20 bg-blue-500/10 text-blue-400 light:border-blue-200 light:bg-blue-50 light:text-blue-700">NUXT</span></td><td class="whitespace-nowrap px-md py-4"><span class="flex items-center gap-2 font-display text-body-md font-bold text-amber-500 light:text-orange-700"><span class="h-2 w-2 rounded-full bg-amber-500 shadow-[0_0_8px_#f59e0b] light:shadow-none light:bg-orange-600"></span> NEEDS REVIEW</span></td><td class="whitespace-nowrap px-md py-4 font-label-sm text-on-surface-variant">[NX-1024] #8842</td><td class="whitespace-nowrap px-md py-4"><div class="flex items-center gap-2"><img src="./Nexus Ultra _ Pull Request Dashboard_files/unnamed(1).png" alt="JS" class="rounded-full object-cover h-6 w-6 text-[10px]"><span class="text-body-md text-on-surface">j.smith</span></div></td><td class="whitespace-nowrap px-md py-4 font-label-sm text-xs text-on-surface-variant">feat/auth → main</td><td class="px-md py-4 font-display text-body-md font-medium text-on-surface">Implement OAuth2 with PKCE flow for mobile clients</td></tr><tr class="group transition-all duration-200 hover:translate-x-1 hover:bg-white/[0.03] light:hover:bg-surface-container-low"><td class="whitespace-nowrap px-md py-4"><span class="rounded-full border px-2 py-1 font-label-sm text-xs font-bold border-emerald-500/20 bg-emerald-500/10 text-emerald-400 light:border-emerald-200 light:bg-emerald-50 light:text-emerald-700">CMS</span></td><td class="whitespace-nowrap px-md py-4"><span class="flex items-center gap-2 font-display text-body-md font-bold text-red-400 light:text-red-700"><span class="h-2 w-2 rounded-full bg-red-500 shadow-[0_0_8px_#ef4444] light:shadow-none light:bg-red-600"></span> CI FAILING</span></td><td class="whitespace-nowrap px-md py-4 font-label-sm text-on-surface-variant">[NX-950] #7719</td><td class="whitespace-nowrap px-md py-4"><div class="flex items-center gap-2"><img src="./Nexus Ultra _ Pull Request Dashboard_files/unnamed(2).png" alt="KV" class="rounded-full object-cover h-6 w-6 text-[10px]"><span class="text-body-md text-on-surface">k.vance</span></div></td><td class="whitespace-nowrap px-md py-4 font-label-sm text-xs text-on-surface-variant">fix/assets → staging</td><td class="px-md py-4 font-display text-body-md font-medium text-on-surface">Resolve race condition in parallel asset compression</td></tr><tr class="group transition-all duration-200 hover:translate-x-1 hover:bg-white/[0.03] light:hover:bg-surface-container-low"><td class="whitespace-nowrap px-md py-4"><span class="rounded-full border px-2 py-1 font-label-sm text-xs font-bold border-blue-500/20 bg-blue-500/10 text-blue-400 light:border-blue-200 light:bg-blue-50 light:text-blue-700">API</span></td><td class="whitespace-nowrap px-md py-4"><span class="flex items-center gap-2 font-display text-body-md font-bold text-red-400 light:text-red-700"><span class="h-2 w-2 rounded-full bg-red-500 shadow-[0_0_8px_#ef4444] light:shadow-none light:bg-red-600"></span> CONFLICT</span></td><td class="whitespace-nowrap px-md py-4 font-label-sm text-on-surface-variant">[NX-1102] #8901</td><td class="whitespace-nowrap px-md py-4"><div class="flex items-center gap-2"><div class="flex items-center justify-center rounded-full bg-surface-container-highest h-6 w-6 text-[10px]">AC</div><span class="text-body-md text-on-surface">a.chen</span></div></td><td class="whitespace-nowrap px-md py-4 font-label-sm text-xs text-on-surface-variant">refactor/db → main</td><td class="px-md py-4 font-display text-body-md font-medium text-on-surface">Migrate legacy user sessions to Redis cluster</td></tr><tr class="group transition-all duration-200 hover:translate-x-1 hover:bg-white/[0.03] light:hover:bg-surface-container-low"><td class="whitespace-nowrap px-md py-4"><span class="rounded-full border px-2 py-1 font-label-sm text-xs font-bold border-blue-500/20 bg-blue-500/10 text-blue-400 light:border-blue-200 light:bg-blue-50 light:text-blue-700">NUXT</span></td><td class="whitespace-nowrap px-md py-4"><span class="flex items-center gap-2 font-display text-body-md font-bold text-outline-variant light:text-on-surface-variant"><span class="h-2 w-2 rounded-full bg-outline-variant"></span> STALE</span></td><td class="whitespace-nowrap px-md py-4 font-label-sm text-on-surface-variant">No Ticket #8812</td><td class="whitespace-nowrap px-md py-4"><div class="flex items-center gap-2"><div class="flex items-center justify-center rounded-full bg-surface-container-highest h-6 w-6 text-[10px]">JS</div><span class="text-body-md text-on-surface">j.smith</span></div></td><td class="whitespace-nowrap px-md py-4 font-label-sm text-xs text-on-surface-variant">docs/api-v2 → main</td><td class="px-md py-4 font-display text-body-md font-medium text-on-surface">Update internal API documentation for v2 endpoints</td></tr><tr class="group transition-all duration-200 hover:translate-x-1 hover:bg-white/[0.03] light:hover:bg-surface-container-low"><td class="whitespace-nowrap px-md py-4"><span class="rounded-full border px-2 py-1 font-label-sm text-xs font-bold border-emerald-500/20 bg-emerald-500/10 text-emerald-400 light:border-emerald-200 light:bg-emerald-50 light:text-emerald-700">CMS</span></td><td class="whitespace-nowrap px-md py-4"><span class="flex items-center gap-2 font-display text-body-md font-bold text-amber-500 light:text-orange-700"><span class="h-2 w-2 rounded-full bg-amber-500 shadow-[0_0_8px_#f59e0b] light:shadow-none light:bg-orange-600"></span> NEEDS REVIEW</span></td><td class="whitespace-nowrap px-md py-4 font-label-sm text-on-surface-variant">[NX-988] #7740</td><td class="whitespace-nowrap px-md py-4"><div class="flex items-center gap-2"><div class="flex items-center justify-center rounded-full bg-surface-container-highest h-6 w-6 text-[10px]">KV</div><span class="text-body-md text-on-surface">k.vance</span></div></td><td class="whitespace-nowrap px-md py-4 font-label-sm text-xs text-on-surface-variant">feat/editor → staging</td><td class="px-md py-4 font-display text-body-md font-medium text-on-surface">Rich text editor integration for blog posts</td></tr><tr class="group transition-all duration-200 hover:translate-x-1 hover:bg-white/[0.03] light:hover:bg-surface-container-low"><td class="whitespace-nowrap px-md py-4"><span class="rounded-full border px-2 py-1 font-label-sm text-xs font-bold border-blue-500/20 bg-blue-500/10 text-blue-400 light:border-blue-200 light:bg-blue-50 light:text-blue-700">API</span></td><td class="whitespace-nowrap px-md py-4"><span class="flex items-center gap-2 font-display text-body-md font-bold text-secondary light:text-blue-700"><span class="h-2 w-2 rounded-full bg-secondary shadow-[0_0_8px_#adc6ff] light:shadow-none light:bg-blue-600"></span> OPEN</span></td><td class="whitespace-nowrap px-md py-4 font-label-sm text-on-surface-variant">[NX-1105] #8910</td><td class="whitespace-nowrap px-md py-4"><div class="flex items-center gap-2"><div class="flex items-center justify-center rounded-full bg-surface-container-highest h-6 w-6 text-[10px]">AC</div><span class="text-body-md text-on-surface">a.chen</span></div></td><td class="whitespace-nowrap px-md py-4 font-label-sm text-xs text-on-surface-variant">fix/cors → main</td><td class="px-md py-4 font-display text-body-md font-medium text-on-surface">Fix CORS issues on staging environment</td></tr><tr class="group transition-all duration-200 hover:translate-x-1 hover:bg-white/[0.03] light:hover:bg-surface-container-low"><td class="whitespace-nowrap px-md py-4"><span class="rounded-full border px-2 py-1 font-label-sm text-xs font-bold border-blue-500/20 bg-blue-500/10 text-blue-400 light:border-blue-200 light:bg-blue-50 light:text-blue-700">NUXT</span></td><td class="whitespace-nowrap px-md py-4"><span class="flex items-center gap-2 font-display text-body-md font-bold text-tertiary light:text-green-700"><span class="h-2 w-2 rounded-full bg-tertiary shadow-[0_0_8px_#4edea3] light:shadow-none light:bg-green-600"></span> APPROVED</span></td><td class="whitespace-nowrap px-md py-4 font-label-sm text-on-surface-variant">- #8850</td><td class="whitespace-nowrap px-md py-4"><div class="flex items-center gap-2"><div class="flex items-center justify-center rounded-full bg-surface-container-highest h-6 w-6 text-[10px]">JS</div><span class="text-body-md text-on-surface">j.smith</span></div></td><td class="whitespace-nowrap px-md py-4 font-label-sm text-xs text-on-surface-variant">chore/deps → main</td><td class="px-md py-4 font-display text-body-md font-medium text-on-surface">Update dependencies and security patches</td></tr></tbody></table></div></section><section class="glass-panel rounded-xl p-xl"><div class="mb-lg flex items-center justify-between"><h3 class="font-display text-headline-md font-semibold text-on-surface"> PR Update Log </h3><span class="rounded-full bg-surface-container-highest px-3 py-1 text-label-sm text-on-surface-variant"> Real-time Feed </span></div></section></main></div><!-- Ambient glow. In light mode tertiary resolves to black, so the second
+       blob is tinted with a soft blue/emerald instead to avoid a grey smudge. --><div class="pointer-events-none fixed bottom-0 right-0 -z-10 h-96 w-96 rounded-full bg-secondary/5 blur-[120px] light:bg-secondary/10"></div><div class="pointer-events-none fixed left-0 top-0 -z-10 h-64 w-64 rounded-full bg-tertiary/5 blur-[100px] light:bg-emerald-400/10"></div></div></div>
+    <script type="module" src="./Nexus Ultra _ Pull Request Dashboard_files/main.ts"></script>
+  
+
+</body></html>

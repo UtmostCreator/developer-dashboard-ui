@@ -1,0 +1,262 @@
+@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================
+   Theme tokens. Values are stored as "R G B" triplets so that
+   Tailwind opacity modifiers (bg-secondary/5, bg-white/[0.03])
+   continue to work.
+
+   Each theme is scoped to an explicit `html.dark` / `html.light`
+   selector (specificity 0,1,1) so it always beats the `:root`
+   fallback (0,1,0) regardless of source order. `:root` mirrors
+   the dark defaults so the app is never unstyled before the
+   theme class is applied.
+   ============================================================ */
+:root,
+html.dark {
+  --color-secondary-container: 5 102 217; /* #0566d9 */
+  --color-on-tertiary-container: 0 147 101; /* #009365 */
+  --color-outline: 144 144 151; /* #909097 */
+  --color-primary-fixed-dim: 190 198 224; /* #bec6e0 */
+  --color-primary-container: 15 23 42; /* #0f172a */
+  --color-inverse-on-surface: 35 49 67; /* #233143 */
+  --color-surface-dim: 5 20 36; /* #051424 */
+  --color-on-primary-container: 121 128 152; /* #798098 */
+  --color-on-secondary-fixed: 0 26 66; /* #001a42 */
+  --color-on-background: 212 228 250; /* #d4e4fa */
+  --color-on-tertiary-fixed: 0 33 19; /* #002113 */
+  --color-background: 5 20 36; /* #051424 */
+  --color-error: 255 180 171; /* #ffb4ab */
+  --color-surface-container-highest: 39 54 71; /* #273647 */
+  --color-surface: 5 20 36; /* #051424 */
+  --color-surface-bright: 44 58 76; /* #2c3a4c */
+  --color-error-container: 147 0 10; /* #93000a */
+  --color-tertiary: 78 222 163; /* #4edea3 */
+  --color-on-surface-variant: 198 198 205; /* #c6c6cd */
+  --color-on-surface: 212 228 250; /* #d4e4fa */
+  --color-on-primary-fixed-variant: 63 70 92; /* #3f465c */
+  --color-inverse-surface: 212 228 250; /* #d4e4fa */
+  --color-on-secondary: 0 46 106; /* #002e6a */
+  --color-on-secondary-fixed-variant: 0 67 149; /* #004395 */
+  --color-inverse-primary: 86 94 116; /* #565e74 */
+  --color-on-tertiary-fixed-variant: 0 82 54; /* #005236 */
+  --color-outline-variant: 69 70 77; /* #45464d */
+  --color-primary-fixed: 218 226 253; /* #dae2fd */
+  --color-surface-container-lowest: 1 15 31; /* #010f1f */
+  --color-secondary-fixed: 216 226 255; /* #d8e2ff */
+  --color-on-primary-fixed: 19 27 46; /* #131b2e */
+  --color-secondary-fixed-dim: 173 198 255; /* #adc6ff */
+  --color-surface-tint: 190 198 224; /* #bec6e0 */
+  --color-on-error-container: 255 218 214; /* #ffdad6 */
+  --color-surface-variant: 39 54 71; /* #273647 */
+  --color-secondary: 173 198 255; /* #adc6ff */
+  --color-on-error: 105 0 5; /* #690005 */
+  --color-surface-container-low: 13 28 45; /* #0d1c2d */
+  --color-primary: 190 198 224; /* #bec6e0 */
+  --color-surface-container-high: 28 43 60; /* #1c2b3c */
+  --color-tertiary-container: 0 28 16; /* #001c10 */
+  --color-surface-container: 18 33 49; /* #122131 */
+  --color-on-tertiary: 0 56 36; /* #003824 */
+  --color-on-primary: 40 48 68; /* #283044 */
+  --color-on-secondary-container: 230 236 255; /* #e6ecff */
+  --color-tertiary-fixed-dim: 78 222 163; /* #4edea3 */
+  --color-tertiary-fixed: 111 251 190; /* #6ffbbe */
+
+  /* Component surfaces (dark) */
+  --glass-bg: 18 33 49; /* rgba(18,33,49,0.7) */
+  --glass-alpha: 0.7;
+  --glass-border: 69 70 77; /* rgba(69,70,77,0.5) */
+  --glass-border-alpha: 0.5;
+  --scrollbar-track: 5 20 36; /* #051424 */
+  --scrollbar-thumb: 39 54 71; /* #273647 */
+  --scrollbar-thumb-hover: 69 70 77; /* #45464d */
+
+  /* Status glow opacity (visible in dark, suppressed in light) */
+  --status-glow: 1;
+  /* Row hover tint base (white in dark, ink in light) */
+  --row-hover: 255 255 255;
+
+  /* Native UI (scrollbars, inputs, autofill) follows the theme. */
+  color-scheme: dark;
+  /* Table surfaces */
+  --table-header-bg: 18 33 49; /* surface-container */
+  --table-row-hover: 28 43 60; /* surface-container-high */
+  /* Native form controls (checkbox/radio/range/progress) follow the theme. */
+  accent-color: rgb(var(--color-secondary));
+  caret-color: rgb(var(--color-secondary));
+}
+
+html.light {
+  --color-secondary-container: 33 112 228; /* #2170e4 */
+  --color-on-tertiary-container: 0 150 104; /* #009668 */
+  --color-outline: 118 119 125; /* #76777d */
+  --color-primary-fixed-dim: 190 198 224; /* #bec6e0 */
+  --color-primary-container: 19 27 46; /* #131b2e */
+  --color-inverse-on-surface: 239 241 243; /* #eff1f3 */
+  --color-surface-dim: 216 218 220; /* #d8dadc */
+  --color-on-primary-container: 124 131 155; /* #7c839b */
+  --color-on-secondary-fixed: 0 26 66; /* #001a42 */
+  --color-on-background: 25 28 30; /* #191c1e */
+  --color-on-tertiary-fixed: 0 33 19; /* #002113 */
+  --color-background: 247 249 251; /* #f7f9fb */
+  --color-error: 186 26 26; /* #ba1a1a */
+  --color-surface-container-highest: 224 227 229; /* #e0e3e5 */
+  --color-surface: 247 249 251; /* #f7f9fb */
+  --color-surface-bright: 247 249 251; /* #f7f9fb */
+  --color-error-container: 255 218 214; /* #ffdad6 */
+  --color-tertiary: 0 0 0; /* #000000 */
+  --color-on-surface-variant: 69 70 77; /* #45464d */
+  --color-on-surface: 25 28 30; /* #191c1e */
+  --color-on-primary-fixed-variant: 63 70 92; /* #3f465c */
+  --color-inverse-surface: 45 49 51; /* #2d3133 */
+  --color-on-secondary: 255 255 255; /* #ffffff */
+  --color-on-secondary-fixed-variant: 0 67 149; /* #004395 */
+  --color-inverse-primary: 190 198 224; /* #bec6e0 */
+  --color-on-tertiary-fixed-variant: 0 82 54; /* #005236 */
+  --color-outline-variant: 198 198 205; /* #c6c6cd */
+  --color-primary-fixed: 218 226 253; /* #dae2fd */
+  --color-surface-container-lowest: 255 255 255; /* #ffffff */
+  --color-secondary-fixed: 216 226 255; /* #d8e2ff */
+  --color-on-primary-fixed: 19 27 46; /* #131b2e */
+  --color-secondary-fixed-dim: 173 198 255; /* #adc6ff */
+  --color-surface-tint: 86 94 116; /* #565e74 */
+  --color-on-error-container: 147 0 10; /* #93000a */
+  --color-surface-variant: 224 227 229; /* #e0e3e5 */
+  --color-secondary: 0 88 190; /* #0058be */
+  --color-on-error: 255 255 255; /* #ffffff */
+  --color-surface-container-low: 242 244 246; /* #f2f4f6 */
+  --color-primary: 0 0 0; /* #000000 */
+  --color-surface-container-high: 230 232 234; /* #e6e8ea */
+  --color-tertiary-container: 0 33 19; /* #002113 */
+  --color-surface-container: 236 238 240; /* #eceef0 */
+  --color-on-tertiary: 255 255 255; /* #ffffff */
+  --color-on-primary: 255 255 255; /* #ffffff */
+  --color-on-secondary-container: 254 252 255; /* #fefcff */
+  --color-tertiary-fixed-dim: 78 222 163; /* #4edea3 */
+  --color-tertiary-fixed: 111 251 190; /* #6ffbbe */
+
+  /* Component surfaces (light) */
+  --glass-bg: 255 255 255; /* solid card */
+  --glass-alpha: 0.85;
+  --glass-border: 198 198 205; /* #c6c6cd */
+  --glass-border-alpha: 1;
+  --scrollbar-track: 241 245 249; /* #f1f5f9 */
+  --scrollbar-thumb: 203 213 225; /* #cbd5e1 */
+  --scrollbar-thumb-hover: 148 163 184; /* #94a3b8 */
+
+  --status-glow: 0;
+  --row-hover: 25 28 30; /* ink */
+
+  /* Native UI (scrollbars, inputs, autofill) follows the theme. */
+  color-scheme: light;
+  /* Table surfaces */
+  --table-header-bg: 242 244 246; /* surface-container-low */
+  --table-row-hover: 236 238 240; /* surface-container */
+  /* Native form controls (checkbox/radio/range/progress) follow the theme. */
+  accent-color: rgb(var(--color-secondary));
+  caret-color: rgb(var(--color-secondary));
+}
+
+body {
+  background-color: rgb(var(--color-background));
+  color: rgb(var(--color-on-surface));
+  font-family: 'Hanken Grotesk', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ============================================================
+   Smooth, eye-comfortable theme switch.
+
+   The harsh "blink" happens when only some surfaces change
+   color instantly. We fade ALL color-bearing properties
+   together over a single comfortable duration so the whole
+   UI cross-fades as one. Only color properties are animated
+   (not transform/opacity) so button presses and hovers stay
+   snappy.
+
+   Duration 320ms / ease: long enough to read as a smooth
+   cross-fade for a full-surface change, short enough to still
+   feel responsive (web.dev recommends ~0.3–0.5s for theme
+   color transitions).
+   ============================================================ */
+*,
+*::before,
+*::after {
+  transition-property: background-color, border-color, color, fill, stroke,
+    box-shadow;
+  transition-duration: 320ms;
+  transition-timing-function: ease;
+}
+
+/* Respect users who ask for less motion: switch instantly. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.material-symbols-outlined {
+  vertical-align: middle;
+}
+
+.glass-panel {
+  background: rgb(var(--glass-bg) / var(--glass-alpha));
+  backdrop-filter: blur(12px);
+  border: 1px solid rgb(var(--glass-border) / var(--glass-border-alpha));
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgb(var(--scrollbar-track));
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgb(var(--scrollbar-thumb));
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(var(--scrollbar-thumb-hover));
+}
+
+/* ============================================================
+   Native form-control compatibility with color-scheme.
+   color-scheme handles caret/scrollbar/spinner chrome, but
+   placeholder + autofill still need explicit theme tokens
+   because browsers paint autofill with a hardcoded color
+   that ignores both color-scheme and background utilities.
+   ============================================================ */
+input,
+textarea,
+select {
+  color: rgb(var(--color-on-surface));
+}
+
+::placeholder {
+  color: rgb(var(--color-on-surface-variant));
+  opacity: 1; /* Firefox dims placeholders by default. */
+}
+
+/* Keep autofilled fields on-theme (Chrome/Safari/Edge). */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+textarea:-webkit-autofill,
+select:-webkit-autofill {
+  -webkit-text-fill-color: rgb(var(--color-on-surface));
+  caret-color: rgb(var(--color-secondary));
+  /* Paint the themed surface over the UA autofill background. */
+  -webkit-box-shadow: 0 0 0 1000px rgb(var(--color-surface-container-lowest)) inset;
+  box-shadow: 0 0 0 1000px rgb(var(--color-surface-container-lowest)) inset;
+  transition: background-color 5000s ease-in-out 0s;
+}
